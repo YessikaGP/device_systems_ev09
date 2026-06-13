@@ -54,11 +54,11 @@ device_systems/
 ├── requirements.txt
 └── README.md
 ```
-![Estructura del proyecto](images/imagen1.png)
+![Estructura del proyecto](Imagen/Imagen1.png)
 ---
 Base de datos generada
 Al ejecutar el servidor por primera vez, SQLAlchemy crea automáticamente el archivo `device_systems.db` con la tabla `users`.
-![Base de datos generada](images/imagen2.png)
+![Base de datos generada](Imagen/Imagen2.png)
 ---
 Endpoints
 Método	Ruta	Descripción	Código
@@ -81,35 +81,35 @@ Datos inválidos (Pydantic)	422 Unprocessable Entity
 PATCH sin datos	400 Bad Request
 ---
 Swagger UI
-![Swagger UI - Vista general](images/imagen3.png)
+![Swagger UI - Vista general](Imagen/Imagen3.png)
 ---
 Pruebas de endpoints
 POST /users — Crear usuario (201 Created)
-![POST crear usuario](images/imagen4.png)
+![POST crear usuario](Imagen/Imagen4.png)
 ---
 POST /users — Email duplicado (400 Bad Request)
-![POST email duplicado](images/imagen5.png)
+![POST email duplicado](Imagen/Imagen5.png)
 ---
 GET /users — Listar usuarios (200 OK)
-![GET listar usuarios](images/imagen6.png)
+![GET listar usuarios](Imagen/Imagen6.png)
 ---
 GET /users/{id} — Obtener por ID (200 OK)
-![GET usuario por ID](images/imagen7.png)
+![GET usuario por ID](Imagen/Imagen7.png)
 ---
 GET /users/{id} — Usuario inexistente (404 Not Found)
-![GET usuario no encontrado](images/imagen8.png)
+![GET usuario no encontrado](Imagen/Imagen8.png)
 ---
 PUT /users/{id} — Actualizar completo (200 OK)
-![PUT actualizar usuario](images/imagen9.png)
+![PUT actualizar usuario](Imagen/Imagen9.png)
 ---
 PATCH /users/{id} — Actualizar parcial (200 OK)
-![PATCH actualizar parcial](images/imagen10.png)
+![PATCH actualizar parcial](Imagen/Imagen10.png)
 ---
 DELETE /users/{id} — Eliminar usuario (204 No Content)
-![DELETE eliminar usuario](images/imagen11.png)
+![DELETE eliminar usuario](Imagen/Imagen11.png)
 ---
 GET /users/{id} — Verificar eliminación (404 Not Found)
-![GET verificar eliminacion](images/imagen12.png)
+![GET verificar eliminacion](Imagen/Imagen12.png)
 ---
 Diferencia entre Modelo SQLAlchemy y Schema Pydantic
 Aspecto	Modelo SQLAlchemy (`user_model.py`)	Schema Pydantic (`user_schema.py`)
